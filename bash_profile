@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Bash profile script. 'source' this from your ~/.bash_profile
 # Customize the SCRIPTS variable if necessary.
-# Use .bash_profile_ext for any non generic commands (e.g. company or personal laptop specific).
+# Use .bash_profile_ext for any non generic commands (e.g. company or personal laptop specific)
 export SCRIPTS="$HOME/dev/personal/scripts"
 echo in $SCRIPTS/bash_profile
 export PATH=$PATH:$SCRIPTS
@@ -20,7 +20,7 @@ alias catBP='cat ~/.bash_profile'
 alias srcbp='source ~/.bash_profile'
 alias dev="cd ~/dev"
 alias repos="cd ~/dev/repos"
-alias pers="cd ~/dev/repos/personal"
+alias pers="cd ~/dev/personal"
 alias scripts="cd ~/dev/personal/scripts"
 alias gitfiles="cd ~/dev/personal/gitfiles"
 
