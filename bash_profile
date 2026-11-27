@@ -7,7 +7,6 @@ echo in $SCRIPTS/bash_profile
 export PATH=$PATH:$SCRIPTS
 
 echo sourcing ~/.bash_profile_ext ...
-echo 
 source ~/.bash_profile_ext
 
 alias l='ls -alt'
@@ -43,9 +42,6 @@ alias dtree="mvn dependency:tree"
 echo "sourcing $HOME/dev/personal/gitfiles/git.sh"
 source "$HOME/dev/personal/gitfiles/git.sh"
 
-#Prompt configuration, including adding git branch to prompt
-# Add this to your ~/.bash_profile or ~/.bashrc
-
 # Function to extract the current Git branch
 parse_git_branch() {
   git branch 2>/dev/null | sed -n '/\* /s///p'
@@ -58,7 +54,6 @@ parse_git_dirty() {
 
 # Light green for path, bright green for branch, red for dirty indicator
 export PS1="\[\033[92m\]\w \[\033[32m\](\$(parse_git_branch)\[\033[31m\]\$(parse_git_dirty)\[\033[32m\])\[\033[00m\]\$ "
-export PS1
 
 ##########
 # git END
