@@ -2,8 +2,8 @@
 #Bash profile script. 'source' this from your ~/.bash_profile and customize the SCRIPTS variable.
 #Any non generic commands (e.g. company or personal laptop specific) can be referenced/sourced from .bash_profile_ext
 #Note that ~ doesn't seem to play well with variables, so using full path
-export SCRIPTS="/Users/shaunabram/dev/scripts"
-echo in $SCRIPTS/bash_profile_shared.sh
+export SCRIPTS="$HOME/dev/personal/scripts"
+echo in $SCRIPTS/bash_profile
 export PATH=$PATH:$SCRIPTS
 
 echo sourcing ~/.bash_profile_ext ...
@@ -26,8 +26,10 @@ alias tmp="cd ~/Documents/tmp"
 alias del="cd ~/Documents/del"
 #alias tl="cd ~/dev/testlab"
 alias dev="cd ~/dev"
-alias scripts="cd ~/dev/scripts"
-alias gitfiles="cd ~/dev/gitfiles"
+alias repos="cd ~/dev/repos"
+alias pers="cd ~/dev/repos/personal"
+alias scripts="cd ~/dev/personal/scripts"
+alias gitfiles="cd ~/dev/personal/gitfiles"
 
 ##########
 #mvn start
@@ -57,21 +59,11 @@ alias dtree="mvn dependency:tree"
 ##########
 # git
 ##########
-echo "sourcing /Users/shaunabram/dev/gitfiles/git.sh"
-source /Users/shaunabram/dev/gitfiles/git.sh
-git config --global core.excludesfile '/Users/shaunabram/dev/gitfiles/.gitignore'
+echo "sourcing $HOME/dev/personal/gitfiles/git.sh"
+source "$HOME/dev/personal/gitfiles/git.sh"
 
-#source ~/git-completion.bash
-#alias glog='git log origin/development..development'
-#alias glog2='git log origin/develop..develop'
-#alias gdiff='git diff origin/development..development'
-#alias gdiff2='git diff origin/develop..develop'
-#alias vigc="vi ~/.gitconfig"
-#alias catgc="cat /Users/shaunabram/dev/gitfiles/.gitconfig"
-#alias s='git status'
-
-echo "sourcing source ~/dev/scripts/.git-prompt.sh (if not found, copy from https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh"
-source ~/dev/scripts/git-prompt.sh
+echo "sourcing ~/dev/personal/scripts/git-prompt.sh (if not found, copy from https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)"
+source "$HOME/dev/personal/scripts/git-prompt.sh"
 
 PS1='[\u@\h \W$(__git_ps1 " (%s)")]\$ '
 
