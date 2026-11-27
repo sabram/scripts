@@ -46,8 +46,6 @@ source "$HOME/dev/personal/gitfiles/git.sh"
 echo "sourcing ~/dev/personal/scripts/git-prompt.sh (if not found, copy from https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)"
 source "$HOME/dev/personal/scripts/git-prompt.sh"
 
-PS1='[\u@\h \W$(__git_ps1 " (%s)")]\$ '
-
 #Prompt configuration, including adding git branch to prompt
 # Add this to your ~/.bash_profile or ~/.bashrc
 
