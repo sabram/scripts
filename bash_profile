@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 # Bash profile script. 'source' this from your ~/.bash_profile
-# Customize the SCRIPTS variable if necessary
-# Any non generic commands (e.g. company or personal laptop specific) can be referenced/sourced from .bash_profile_ext
-#Note that ~ doesn't seem to play well with variables, so using full path
+# Customize the SCRIPTS variable if necessary.
+# Use .bash_profile_ext for any non generic commands (e.g. company or personal laptop specific).
 export SCRIPTS="$HOME/dev/personal/scripts"
 echo in $SCRIPTS/bash_profile
 export PATH=$PATH:$SCRIPTS
